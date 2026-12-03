@@ -101,6 +101,41 @@
   color: rgba(255, 255, 255, 0.58);
 }
 
+.footer-credit {
+  width: 100%;
+  padding: 14px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  text-align: center;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.footer-credit a {
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+}
+
+.footer-credit a:hover {
+  color: var(--accent);
+}
+
+/* keep the sticky WhatsApp bar from covering the credit */
+.has-sticky-cta .footer-credit {
+  padding-bottom: 88px;
+}
+
+@media (max-width: 768px) {
+  /* keep the floating Call/WhatsApp button from covering the credit */
+  .footer-credit {
+    padding-bottom: 96px;
+  }
+  .has-sticky-cta .footer-credit {
+    padding-bottom: 150px;
+  }
+}
+
 @media (max-width: 900px) {
   .footer-grid {
     grid-template-columns: 1fr 1fr 1fr;

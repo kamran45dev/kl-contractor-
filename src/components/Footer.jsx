@@ -66,6 +66,13 @@ export default function Footer() {
           <p>&copy; {new Date().getFullYear()} KL Plumber. All rights reserved.</p>
         </div>
       </div>
+
+      <div className="footer-credit">
+        <p>
+          Made and managed by{' '}
+          <a href="https://nktandem.com" target="_blank" rel="noopener">NK Tandem</a>
+        </p>
+      </div>
     </footer>
   )
 }
