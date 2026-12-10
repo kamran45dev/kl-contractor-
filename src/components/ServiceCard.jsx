@@ -46,9 +46,14 @@ export default function ServiceCard({ service, revealDirection, revealDelay = 0 
           onClick={() => setLightboxOpen(true)}
           aria-label={`View ${service.title} photo`}
         >
-          <div
+          <img
             className="service-card-image"
-            style={{ backgroundImage: `url(${image})` }}
+            src={`/images/cards/${service.slug}.webp`}
+            alt=""
+            width="640"
+            height="480"
+            loading="lazy"
+            decoding="async"
           />
           <div className="service-card-icon">{icons[service.icon]}</div>
           <span className="service-card-zoom">
